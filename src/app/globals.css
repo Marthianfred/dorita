@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #840517;
+  --primary-container: #a6242b;
+  --secondary: #436182;
+  --background: #fdf9ef;
+  --surface: #f7f3e9;
+  --surface-low: #f0ebe0;
+  --surface-high: #faf8f3;
+  --tertiary: #5b3814;
+  --on-surface: #1c1c16;
+  --on-surface-variant: #4a4a44;
+  --on-primary: #ffffff;
+  --outline: #e1bfbc;
+}
+
+body {
+  background: var(--background);
+  color: var(--on-surface);
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-weight: 600;
+}
+
+.glass {
+  background: rgba(253, 249, 239, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.gradient-primary {
+  background: radial-gradient(circle at center, var(--primary-container), var(--primary));
+}
+
+.shadow-ambient {
+  box-shadow: 0 8px 24px rgba(28, 28, 22, 0.06), 0 2px 8px rgba(28, 28, 22, 0.04);
+}
+
+.section-surface {
+  background: var(--surface);
+}
+
+input:focus {
+  outline: none;
+  border-bottom: 1px solid var(--outline);
+}
